@@ -1,0 +1,20 @@
+{
+  "name": "cdk_gitlab_runner",
+  "package": "cdk-gitlab-runner",
+  "version": "1.0.0",
+  "title": "مكتبة cdk_gitlab_runner للغة APL",
+  "description": "مكتبة cdk_gitlab_runner للغة APL. كلمات عربية للغة APL تلف حزمة cdk_gitlab_runner.",
+  "entry": "cdk_gitlab_runner_funcs.py",
+  "license": "PSF-2.0",
+  "python": ">=3.9",
+  "requires": [
+    "cdk-gitlab-runner"
+  ],
+  "libraries": [],
+  "keywords": [
+    "apl",
+    "arabic",
+    "cdk_gitlab_runner"
+  ],
+  "homepage": "https://github.com/AmmarBasha2011/apl-cdk_gitlab_runner"
+}
